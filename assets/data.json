@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,8 +39,8 @@
     "papers": 42
   },
   "openalex": {
-    "citations": 1118,
-    "works": 45,
+    "citations": 1119,
+    "works": 46,
     "h": 11,
     "i10": 13,
     "by_year": [
@@ -90,7 +90,7 @@
       },
       {
         "year": 2025,
-        "cites": 273
+        "cites": 274
       },
       {
         "year": 2026,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2026-11-28",
-    "citations": 1347,
+    "fetched": "2026-11-29",
+    "citations": 1352,
     "h": 14,
     "i10": 17,
     "papers": 59,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 753
+        "cites": 758
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -562,7 +562,7 @@
       },
       {
         "year": 2026,
-        "cites": 299
+        "cites": 304
       }
     ]
   },
@@ -570,7 +570,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 636,
+      "c": 637,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1791,11 +1791,31 @@
           "Inserm"
         ]
       ]
+    },
+    {
+      "t": "Experimental Demonstration and Linewidth Analysis of Dual-Cascaded All-Optical and Electro-Optical SOA-MZI Mixers for Concurrent Up and Down Frequency Mixing",
+      "y": 2026,
+      "c": 0,
+      "type": "article",
+      "doi": "https://doi.org/10.64897/ieet.2026v2i1.001",
+      "venue": "Insights of Electrical Engineering and Technology",
+      "a": [
+        [
+          "A5073350854",
+          "Hassan Termos",
+          "Institute of Photonic Sciences"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ]
+      ]
     }
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1347,
+    "citations": 1352,
     "h": 14,
     "i10": 17,
     "papers": 59,
@@ -1843,7 +1863,7 @@
       },
       {
         "year": 2026,
-        "cites": 299
+        "cites": 304
       }
     ],
     "by_year_source": "Google Scholar"
