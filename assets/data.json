@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -34,13 +34,13 @@
     ]
   },
   "s2": {
-    "citations": 902,
+    "citations": 910,
     "h": 10,
     "papers": 42
   },
   "openalex": {
-    "citations": 1121,
-    "works": 46,
+    "citations": 1124,
+    "works": 47,
     "h": 11,
     "i10": 13,
     "by_year": [
@@ -94,16 +94,16 @@
       },
       {
         "year": 2026,
-        "cites": 281
+        "cites": 284
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "citations": 1353,
     "h": 14,
     "i10": 17,
-    "papers": 59,
+    "papers": 60,
     "articles": [
       {
         "title": "A new backdoor attack in cnns by training set corruption without label poisoning",
@@ -379,6 +379,13 @@
         "cites": 1
       },
       {
+        "title": "Experimental Demonstration and Linewidth Analysis of Dual-Cascaded All-Optical and Electro-Optical SOA-MZI Mixers for Concurrent Up and Down Frequency Mixing",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:cFHS6HbyZ2cC",
+        "year": 2026,
+        "publication": "Insights of Electrical Engineering and Technology, 001-001, 2026",
+        "cites": 0
+      },
+      {
         "title": "Turning Distillation against Obfuscation: A Recovery Framework for DNN White-Box Watermarks",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:fPk4N6BV_jEC",
         "year": 2026,
@@ -570,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 638,
+      "c": 641,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -943,7 +950,7 @@
         [
           "A5015656596",
           "Quentin Le Roux",
-          "Institut national de recherche en sciences et technologies du num\u00e9rique"
+          "Thales (France)"
         ],
         [
           "A5046279472",
@@ -1811,6 +1818,31 @@
           "Inserm"
         ]
       ]
+    },
+    {
+      "t": "One Patient, Many Channels: code and aggregate results",
+      "y": 2026,
+      "c": 0,
+      "type": "software",
+      "doi": "https://doi.org/10.5281/zenodo.24712497",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "a": [
+        [
+          "A5115456062",
+          "P.I. Zamroz",
+          "Lviv Polytechnic National University"
+        ],
+        [
+          "A5043411973",
+          "Sandrine Vaton",
+          "IMT Atlantique"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ]
+      ]
     }
   ],
   "summary": {
@@ -1818,7 +1850,7 @@
     "citations": 1353,
     "h": 14,
     "i10": 17,
-    "papers": 59,
+    "papers": 60,
     "papers_source": "Google Scholar",
     "by_year": [
       {
