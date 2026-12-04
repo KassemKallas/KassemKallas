@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 42
   },
   "openalex": {
-    "citations": 1124,
+    "citations": 1125,
     "works": 47,
     "h": 11,
     "i10": 13,
@@ -94,13 +94,13 @@
       },
       {
         "year": 2026,
-        "cites": 284
+        "cites": 285
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-03",
-    "citations": 1353,
+    "fetched": "2026-12-04",
+    "citations": 1355,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 759
+        "cites": 760
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -288,18 +288,18 @@
         "cites": 3
       },
       {
+        "title": "Performance Characterizations of a Simultaneous\" AND\"-\" OR\" Gates System Dependent on a Parallel-Series SOA-MZIs Combination",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:rO6llkc54NcC",
+        "year": 2026,
+        "publication": "Journal of Electronics and Electrical Engineering, 181-202, 2026",
+        "cites": 2
+      },
+      {
         "title": "Efficient deep-learning-based decision fusion for adversarial sensor networks with Byzantine attacks",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:lSLTfruPkqcC",
         "year": 2025,
         "publication": "IEEE Sensors Journal 25 (13), 25905-25913, 2025",
         "cites": 2
-      },
-      {
-        "title": "Performance Characterizations of a Simultaneous\" AND\"-\" OR\" Gates System Dependent on a Parallel-Series SOA-MZIs Combination",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:rO6llkc54NcC",
-        "year": 2026,
-        "publication": "Journal of Electronics and Electrical Engineering, 181-202, 2026",
-        "cites": 1
       },
       {
         "title": "A Durable Backdoor Attack on Medical Imaging via Federated Learning",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 305
+        "cites": 307
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 641,
+      "c": 642,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1250,12 +1250,12 @@
         [
           "A5120336314",
           "Carine Tannous",
-          "IMT Atlantique"
+          "Inserm"
         ],
         [
           "A5116772153",
           "Hichem Faraoun",
-          "IMT Atlantique"
+          "Inserm"
         ]
       ]
     },
@@ -1847,7 +1847,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1353,
+    "citations": 1355,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1895,7 +1895,7 @@
       },
       {
         "year": 2026,
-        "cites": 305
+        "cites": 307
       }
     ],
     "by_year_source": "Google Scholar"

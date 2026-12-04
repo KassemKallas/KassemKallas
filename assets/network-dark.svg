@@ -4,8 +4,8 @@
 <text x="24" y="36" font-size="18" font-weight="700" fill="#E6EDF3">Collaboration map</text>
 <text x="856" y="36" font-size="12" text-anchor="end" class="m">34 co-authors · 8 institution groups · OpenAlex</text>
 <line class="e" style="animation-delay:0.00s" x1="440.0" y1="272" x2="551.0" y2="133.4" stroke="#43C3CB" stroke-width="4.50" opacity="0.85" stroke-linecap="round"/>
-<line class="e" style="animation-delay:-0.25s" x1="440.0" y1="272" x2="707.9" y2="214.6" stroke="#43C3CB" stroke-width="2.29" opacity="0.53" stroke-linecap="round"/>
-<line class="e" style="animation-delay:-0.50s" x1="440.0" y1="272" x2="707.9" y2="329.4" stroke="#43C3CB" stroke-width="2.11" opacity="0.51" stroke-linecap="round"/>
+<line class="e" style="animation-delay:-0.25s" x1="440.0" y1="272" x2="707.9" y2="214.6" stroke="#43C3CB" stroke-width="2.47" opacity="0.56" stroke-linecap="round"/>
+<line class="e" style="animation-delay:-0.50s" x1="440.0" y1="272" x2="707.9" y2="329.4" stroke="#43C3CB" stroke-width="2.29" opacity="0.53" stroke-linecap="round"/>
 <line class="e" style="animation-delay:-0.75s" x1="440.0" y1="272" x2="551.0" y2="410.6" stroke="#43C3CB" stroke-width="2.11" opacity="0.51" stroke-linecap="round"/>
 <line class="e" style="animation-delay:-1.00s" x1="440.0" y1="272" x2="329.0" y2="410.6" stroke="#43C3CB" stroke-width="2.11" opacity="0.51" stroke-linecap="round"/>
 <line class="e" style="animation-delay:-1.25s" x1="440.0" y1="272" x2="172.1" y2="329.4" stroke="#43C3CB" stroke-width="1.37" opacity="0.40" stroke-linecap="round"/>
@@ -17,18 +17,18 @@
 <circle class="n" style="animation-delay:0.36s" cx="552.4" cy="116.7" r="7.9" fill="#43C3CB" fill-opacity="0.82"><title>Andrea Abrardo · 13 papers</title></circle>
 <circle class="n" style="animation-delay:0.39s" cx="563.1" cy="149.2" r="5.4" fill="#43C3CB" fill-opacity="0.46"><title>Ehsan Nowroozi · 3 papers</title></circle>
 <circle class="n" style="animation-delay:0.42s" cx="528.8" cy="129.5" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Riccardo Lazzeretti · 1 papers</title></circle>
-<circle cx="707.9" cy="214.6" r="31.0" fill="#161B22" stroke="#30363D"/>
-<circle class="n" style="animation-delay:0.42s" cx="715.7" cy="214.6" r="6.1" fill="#43C3CB" fill-opacity="0.53"><title>Hichem Faraoun · 5 papers</title></circle>
-<circle class="n" style="animation-delay:0.45s" cx="698.0" cy="223.7" r="5.0" fill="#43C3CB" fill-opacity="0.42"><title>Carine Tannous · 2 papers</title></circle>
-<circle class="n" style="animation-delay:0.48s" cx="709.4" cy="197.3" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Mahdieh Pouresmaeil · 1 papers</title></circle>
-<circle class="n" style="animation-delay:0.51s" cx="720.4" cy="230.9" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Sandrine Vaton · 1 papers</title></circle>
-<circle cx="707.9" cy="329.4" r="34.4" fill="#161B22" stroke="#30363D"/>
-<circle class="n" style="animation-delay:0.54s" cx="715.2" cy="329.4" r="6.4" fill="#43C3CB" fill-opacity="0.57"><title>Reda Bellafqira · 6 papers</title></circle>
-<circle class="n" style="animation-delay:0.57s" cx="698.6" cy="338.0" r="6.4" fill="#43C3CB" fill-opacity="0.57"><title>Gouenou Coatrieux · 6 papers</title></circle>
-<circle class="n" style="animation-delay:0.60s" cx="709.4" cy="313.1" r="5.0" fill="#43C3CB" fill-opacity="0.42"><title>Mohammed Lansari · 2 papers</title></circle>
-<circle class="n" style="animation-delay:0.63s" cx="719.7" cy="344.8" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Tamara El Hajjar · 1 papers</title></circle>
-<circle class="n" style="animation-delay:0.66s" cx="686.3" cy="325.6" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Gwenolé Quellec · 1 papers</title></circle>
-<circle class="n" style="animation-delay:0.69s" cx="728.4" cy="316.4" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Vincent Thouvenot · 1 papers</title></circle>
+<circle cx="707.9" cy="214.6" r="35.8" fill="#161B22" stroke="#30363D"/>
+<circle class="n" style="animation-delay:0.42s" cx="715.1" cy="214.6" r="6.4" fill="#43C3CB" fill-opacity="0.57"><title>Reda Bellafqira · 6 papers</title></circle>
+<circle class="n" style="animation-delay:0.45s" cx="698.8" cy="223.0" r="6.4" fill="#43C3CB" fill-opacity="0.57"><title>Gouenou Coatrieux · 6 papers</title></circle>
+<circle class="n" style="animation-delay:0.48s" cx="709.3" cy="198.6" r="5.0" fill="#43C3CB" fill-opacity="0.42"><title>Mohammed Lansari · 2 papers</title></circle>
+<circle class="n" style="animation-delay:0.51s" cx="719.5" cy="229.7" r="5.0" fill="#43C3CB" fill-opacity="0.42"><title>Carine Tannous · 2 papers</title></circle>
+<circle class="n" style="animation-delay:0.54s" cx="686.7" cy="210.8" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Tamara El Hajjar · 1 papers</title></circle>
+<circle class="n" style="animation-delay:0.57s" cx="728.0" cy="201.8" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Gwenolé Quellec · 1 papers</title></circle>
+<circle class="n" style="animation-delay:0.60s" cx="701.2" cy="239.6" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Vincent Thouvenot · 1 papers</title></circle>
+<circle cx="707.9" cy="329.4" r="29.0" fill="#161B22" stroke="#30363D"/>
+<circle class="n" style="animation-delay:0.54s" cx="716.1" cy="329.4" r="6.1" fill="#43C3CB" fill-opacity="0.53"><title>Hichem Faraoun · 5 papers</title></circle>
+<circle class="n" style="animation-delay:0.57s" cx="697.5" cy="339.0" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Mahdieh Pouresmaeil · 1 papers</title></circle>
+<circle class="n" style="animation-delay:0.60s" cx="709.5" cy="311.2" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Sandrine Vaton · 1 papers</title></circle>
 <circle cx="551.0" cy="410.6" r="23.5" fill="#161B22" stroke="#30363D"/>
 <circle class="n" style="animation-delay:0.66s" cx="551.0" cy="410.6" r="6.4" fill="#43C3CB" fill-opacity="0.57"><title>Teddy Furon · 6 papers</title></circle>
 <circle cx="329.0" cy="410.6" r="32.8" fill="#161B22" stroke="#30363D"/>
@@ -54,8 +54,8 @@
 <circle class="n" style="animation-delay:1.41s" cx="301.6" cy="144.7" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Hanene F. Z. Brachemi Meftah · 1 papers</title></circle>
 <circle class="n" style="animation-delay:1.44s" cx="342.2" cy="105.2" r="4.5" fill="#43C3CB" fill-opacity="0.39"><title>Christian José Tipantuña · 1 papers</title></circle>
 <text x="551.0" y="76.6" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">University of Siena<tspan font-weight="400" class="m"> · 19 papers</tspan></text><text x="551.0" y="92.6" font-size="12" text-anchor="middle" class="m">Barni, Tondi, Abrardo +2</text>
-<text x="707.9" y="159.6" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">IMT Atlantique<tspan font-weight="400" class="m"> · 7 papers</tspan></text><text x="707.9" y="175.6" font-size="12" text-anchor="middle" class="m">Faraoun, Tannous, Pouresmaeil +1</text>
-<text x="707.9" y="381.8" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">INSERM<tspan font-weight="400" class="m"> · 6 papers</tspan></text><text x="707.9" y="397.8" font-size="12" text-anchor="middle" class="m">Bellafqira, Coatrieux, Lansari +3</text>
+<text x="707.9" y="154.8" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">INSERM<tspan font-weight="400" class="m"> · 8 papers</tspan></text><text x="707.9" y="170.8" font-size="12" text-anchor="middle" class="m">Bellafqira, Coatrieux, Lansari +4</text>
+<text x="707.9" y="376.4" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">IMT Atlantique<tspan font-weight="400" class="m"> · 7 papers</tspan></text><text x="707.9" y="392.4" font-size="12" text-anchor="middle" class="m">Faraoun, Pouresmaeil, Vaton</text>
 <text x="551.0" y="452.1" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">Inria<tspan font-weight="400" class="m"> · 6 papers</tspan></text><text x="551.0" y="468.1" font-size="12" text-anchor="middle" class="m">Furon</text>
 <text x="329.0" y="461.4" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">Thales<tspan font-weight="400" class="m"> · 6 papers</tspan></text><text x="329.0" y="477.4" font-size="12" text-anchor="middle" class="m">Le Roux, Kapusta, Bettan +2</text>
 <text x="172.1" y="370.9" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EDF3">Institute of Photonic Sciences<tspan font-weight="400" class="m"> · 2 papers</tspan></text><text x="172.1" y="386.9" font-size="12" text-anchor="middle" class="m">Termos</text>
