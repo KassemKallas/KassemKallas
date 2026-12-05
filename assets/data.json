@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,8 +39,8 @@
     "papers": 42
   },
   "openalex": {
-    "citations": 1125,
-    "works": 47,
+    "citations": 1129,
+    "works": 48,
     "h": 11,
     "i10": 13,
     "by_year": [
@@ -78,11 +78,11 @@
       },
       {
         "year": 2022,
-        "cites": 99
+        "cites": 98
       },
       {
         "year": 2023,
-        "cites": 137
+        "cites": 139
       },
       {
         "year": 2024,
@@ -90,17 +90,17 @@
       },
       {
         "year": 2025,
-        "cites": 274
+        "cites": 275
       },
       {
         "year": 2026,
-        "cites": 285
+        "cites": 287
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-04",
-    "citations": 1355,
+    "fetched": "2026-12-05",
+    "citations": 1359,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 760
+        "cites": 764
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 307
+        "cites": 311
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 642,
+      "c": 643,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1021,6 +1021,41 @@
           "A5046279472",
           "Kassem Kallas",
           "Inserm"
+        ]
+      ]
+    },
+    {
+      "t": "TriniMark: A Robust Generative Speech Watermarking Method for Trinity-Level Traceability",
+      "y": 2025,
+      "c": 3,
+      "type": "preprint",
+      "doi": "https://doi.org/10.48550/arxiv.2504.20532",
+      "venue": "arXiv",
+      "a": [
+        [
+          "A5100616715",
+          "Yue Li",
+          ""
+        ],
+        [
+          "A5106481242",
+          "Weizhi Liu",
+          ""
+        ],
+        [
+          "A5166039039",
+          "Kaiqing Lin",
+          ""
+        ],
+        [
+          "A5034780150",
+          "Dongdong Lin",
+          ""
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          ""
         ]
       ]
     },
@@ -1847,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1355,
+    "citations": 1359,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1895,7 +1930,7 @@
       },
       {
         "year": 2026,
-        "cites": 307
+        "cites": 311
       }
     ],
     "by_year_source": "Google Scholar"
