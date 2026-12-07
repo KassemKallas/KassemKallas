@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 42
   },
   "openalex": {
-    "citations": 1129,
+    "citations": 1131,
     "works": 48,
     "h": 11,
     "i10": 13,
@@ -74,7 +74,7 @@
       },
       {
         "year": 2021,
-        "cites": 44
+        "cites": 45
       },
       {
         "year": 2022,
@@ -94,13 +94,13 @@
       },
       {
         "year": 2026,
-        "cites": 287
+        "cites": 288
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-06",
-    "citations": 1359,
+    "fetched": "2026-12-07",
+    "citations": 1361,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 764
+        "cites": 766
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -565,11 +565,11 @@
       },
       {
         "year": 2025,
-        "cites": 332
+        "cites": 333
       },
       {
         "year": 2026,
-        "cites": 311
+        "cites": 312
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 643,
+      "c": 644,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1165,6 +1165,31 @@
       ]
     },
     {
+      "t": "A Zero\u2011Sum Game\u2011Theoretic Analysis for Cost\u2011Aware Backdoor Attacks and Defenses in Deep Learning",
+      "y": 2025,
+      "c": 2,
+      "type": "article",
+      "doi": "https://doi.org/10.54963/jic.v4i2.1576",
+      "venue": "Journal of Intelligent Communication",
+      "a": [
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ],
+        [
+          "A5120336314",
+          "Carine Tannous",
+          "Inserm"
+        ],
+        [
+          "A5116772153",
+          "Hichem Faraoun",
+          "Inserm"
+        ]
+      ]
+    },
+    {
       "t": "Information Fusion in Distributed Sensor Networks with Byzantines",
       "y": 2020,
       "c": 11,
@@ -1265,31 +1290,6 @@
         [
           "A5062289182",
           "Gouenou Coatrieux",
-          "Inserm"
-        ]
-      ]
-    },
-    {
-      "t": "A Zero\u2011Sum Game\u2011Theoretic Analysis for Cost\u2011Aware Backdoor Attacks and Defenses in Deep Learning",
-      "y": 2025,
-      "c": 1,
-      "type": "article",
-      "doi": "https://doi.org/10.54963/jic.v4i2.1576",
-      "venue": "Journal of Intelligent Communication",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Inserm"
-        ],
-        [
-          "A5120336314",
-          "Carine Tannous",
-          "Inserm"
-        ],
-        [
-          "A5116772153",
-          "Hichem Faraoun",
           "Inserm"
         ]
       ]
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1359,
+    "citations": 1361,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1926,11 +1926,11 @@
       },
       {
         "year": 2025,
-        "cites": 332
+        "cites": 333
       },
       {
         "year": 2026,
-        "cites": 311
+        "cites": 312
       }
     ],
     "by_year_source": "Google Scholar"
