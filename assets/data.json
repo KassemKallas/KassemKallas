@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2026-12-07",
-    "citations": 1361,
+    "fetched": "2026-12-08",
+    "citations": 1360,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 766
+        "cites": 765
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 312
+        "cites": 311
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 644,
+      "c": 646,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -770,7 +770,7 @@
         [
           "A5046279472",
           "Kassem Kallas",
-          "Laboratoire de Traitement de l'Information M\u00e9dicale"
+          "Inserm"
         ]
       ]
     },
@@ -1770,7 +1770,7 @@
         [
           "A5046279472",
           "Kassem Kallas",
-          "Laboratoire de Traitement de l'Information M\u00e9dicale"
+          "Inserm"
         ],
         [
           "A5062906790",
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1361,
+    "citations": 1360,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1930,7 +1930,7 @@
       },
       {
         "year": 2026,
-        "cites": 312
+        "cites": 311
       }
     ],
     "by_year_source": "Google Scholar"
