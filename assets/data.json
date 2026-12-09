@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -34,12 +34,12 @@
     ]
   },
   "s2": {
-    "citations": 910,
+    "citations": 916,
     "h": 10,
-    "papers": 42
+    "papers": 43
   },
   "openalex": {
-    "citations": 1131,
+    "citations": 1136,
     "works": 48,
     "h": 11,
     "i10": 13,
@@ -66,7 +66,7 @@
       },
       {
         "year": 2019,
-        "cites": 7
+        "cites": 6
       },
       {
         "year": 2020,
@@ -74,7 +74,7 @@
       },
       {
         "year": 2021,
-        "cites": 45
+        "cites": 46
       },
       {
         "year": 2022,
@@ -82,7 +82,7 @@
       },
       {
         "year": 2023,
-        "cites": 139
+        "cites": 140
       },
       {
         "year": 2024,
@@ -90,16 +90,16 @@
       },
       {
         "year": 2025,
-        "cites": 275
+        "cites": 276
       },
       {
         "year": 2026,
-        "cites": 288
+        "cites": 291
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-08",
+    "fetched": "2026-12-09",
     "citations": 1360,
     "h": 14,
     "i10": 17,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 646,
+      "c": 647,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -602,7 +602,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 148,
+      "c": 149,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
@@ -837,7 +837,7 @@
     {
       "t": "A Game-Theoretic Framework for Optimum Decision Fusion in the Presence of Byzantines",
       "y": 2016,
-      "c": 31,
+      "c": 32,
       "type": "article",
       "doi": "https://doi.org/10.1109/tifs.2016.2526963",
       "venue": "IEEE Transactions on Information Forensics and Security",
