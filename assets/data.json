@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,10 +39,10 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1136,
+    "citations": 1178,
     "works": 48,
-    "h": 11,
-    "i10": 13,
+    "h": 12,
+    "i10": 14,
     "by_year": [
       {
         "year": 2014,
@@ -58,7 +58,7 @@
       },
       {
         "year": 2017,
-        "cites": 5
+        "cites": 8
       },
       {
         "year": 2018,
@@ -90,17 +90,17 @@
       },
       {
         "year": 2025,
-        "cites": 276
+        "cites": 314
       },
       {
         "year": 2026,
-        "cites": 291
+        "cites": 292
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-09",
-    "citations": 1360,
+    "fetched": "2026-12-10",
+    "citations": 1361,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -117,7 +117,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:Y0pCki6q_DkC",
         "year": 2020,
         "publication": "2020 IEEE international workshop on information forensics and security (WIFS \u2026, 2020",
-        "cites": 158
+        "cites": 159
       },
       {
         "title": "A comprehensive survey on backdoor attacks and their defenses in face recognition systems",
@@ -561,15 +561,15 @@
       },
       {
         "year": 2024,
-        "cites": 277
+        "cites": 278
       },
       {
         "year": 2025,
-        "cites": 333
+        "cites": 340
       },
       {
         "year": 2026,
-        "cites": 311
+        "cites": 304
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 647,
+      "c": 651,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -602,7 +602,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 149,
+      "c": 151,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
@@ -632,7 +632,7 @@
     {
       "t": "A Comprehensive Survey on Backdoor Attacks and Their Defenses in Face Recognition Systems",
       "y": 2024,
-      "c": 47,
+      "c": 50,
       "type": "article",
       "doi": "https://doi.org/10.1109/access.2024.3382584",
       "venue": "IEEE Access",
@@ -640,7 +640,7 @@
         [
           "A5015656596",
           "Quentin Le Roux",
-          "Thales (France)"
+          "Institut national de recherche en sciences et technologies du num\u00e9rique"
         ],
         [
           "A5067341186",
@@ -712,7 +712,7 @@
     {
       "t": "On the Transferability of Adversarial Examples against CNN-based Image Forensics",
       "y": 2019,
-      "c": 46,
+      "c": 47,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icassp.2019.8683772",
       "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
@@ -742,7 +742,7 @@
     {
       "t": "Energy Backdoor Attack to Deep Neural Networks",
       "y": 2025,
-      "c": 8,
+      "c": 9,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icassp49660.2025.10888330",
       "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
@@ -777,7 +777,7 @@
     {
       "t": "Deep Learning for Path Loss Prediction in the 3.5 GHz CBRS Spectrum Band",
       "y": 2022,
-      "c": 28,
+      "c": 29,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wcnc51071.2022.9771737",
       "venue": "IEEE Wireless Communications and Networking Conference",
@@ -807,7 +807,7 @@
     {
       "t": "Strategic safeguarding: A game theoretic approach for analyzing attacker-defender behavior in DNN backdoors",
       "y": 2024,
-      "c": 16,
+      "c": 18,
       "type": "article",
       "doi": "https://doi.org/10.1186/s13635-024-00180-5",
       "venue": "EURASIP Journal on Information Security",
@@ -835,39 +835,9 @@
       ]
     },
     {
-      "t": "A Game-Theoretic Framework for Optimum Decision Fusion in the Presence of Byzantines",
-      "y": 2016,
-      "c": 32,
-      "type": "article",
-      "doi": "https://doi.org/10.1109/tifs.2016.2526963",
-      "venue": "IEEE Transactions on Information Forensics and Security",
-      "a": [
-        [
-          "A5026258680",
-          "Andrea Abrardo",
-          "University of Siena"
-        ],
-        [
-          "A5007836692",
-          "Mauro Barni",
-          "University of Siena"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "University of Siena"
-        ],
-        [
-          "A5026139768",
-          "Benedetta Tondi",
-          "University of Siena"
-        ]
-      ]
-    },
-    {
       "t": "Deep Learning for Radar Signal Detection in the 3.5 GHz CBRS Band",
       "y": 2021,
-      "c": 30,
+      "c": 31,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/dyspan53946.2021.9677280",
       "venue": "IEEE International Symposium on Dynamic Spectrum Access Networks",
@@ -900,9 +870,39 @@
       ]
     },
     {
+      "t": "A Game-Theoretic Framework for Optimum Decision Fusion in the Presence of Byzantines",
+      "y": 2016,
+      "c": 34,
+      "type": "article",
+      "doi": "https://doi.org/10.1109/tifs.2016.2526963",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "a": [
+        [
+          "A5026258680",
+          "Andrea Abrardo",
+          "University of Siena"
+        ],
+        [
+          "A5007836692",
+          "Mauro Barni",
+          "University of Siena"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "University of Siena"
+        ],
+        [
+          "A5026139768",
+          "Benedetta Tondi",
+          "University of Siena"
+        ]
+      ]
+    },
+    {
       "t": "RoSe-Mix: Robust and Secure Deep Neural Network Watermarking in Black-Box Settings via Image Mixup",
       "y": 2025,
-      "c": 5,
+      "c": 6,
       "type": "article",
       "doi": "https://doi.org/10.3390/make7020032",
       "venue": "Machine Learning and Knowledge Extraction",
@@ -942,7 +942,7 @@
     {
       "t": "REStore: Exploring a Black-Box Defense against DNN Backdoors using Rare Event Simulation",
       "y": 2024,
-      "c": 10,
+      "c": 12,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/satml59370.2024.00021",
       "venue": "IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)",
@@ -950,7 +950,7 @@
         [
           "A5015656596",
           "Quentin Le Roux",
-          "Thales (France)"
+          "Institut national de recherche en sciences et technologies du num\u00e9rique"
         ],
         [
           "A5046279472",
@@ -967,7 +967,7 @@
     {
       "t": "Luminance-based video backdoor attack against anti-spoofing rebroadcast detection",
       "y": 2019,
-      "c": 19,
+      "c": 22,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/mmsp.2019.8901711",
       "venue": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
@@ -997,7 +997,7 @@
     {
       "t": "FLARE: Federated Learning Attack via Robust Expectation-Based Backdooring Using GAN",
       "y": 2025,
-      "c": 3,
+      "c": 4,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/ic_etc65981.2025.11141092",
       "venue": "International Conference on Emerging Technologies and Computing (IC_ETC)",
@@ -1010,13 +1010,73 @@
         [
           "A5069264855",
           "Reda Bellafqira",
-          "IMT Atlantique"
+          "Inserm"
         ],
         [
           "A5062289182",
           "Gouenou Coatrieux",
-          "IMT Atlantique"
+          "Inserm"
         ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ]
+      ]
+    },
+    {
+      "t": "ROSE: A RObust and SEcure DNN Watermarking",
+      "y": 2022,
+      "c": 16,
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.1109/wifs55849.2022.9975300",
+      "venue": "IEEE International Workshop on Information Forensics and Security",
+      "a": [
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
+        ],
+        [
+          "A5062906790",
+          "Teddy Furon",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
+        ]
+      ]
+    },
+    {
+      "t": "A Double-Edged Sword: The Power of Two in Defending Against DNN Backdoor Attacks",
+      "y": 2024,
+      "c": 9,
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.23919/eusipco63174.2024.10715340",
+      "venue": "European Signal Processing Conference (EUSIPCO)",
+      "a": [
+        [
+          "A5015656596",
+          "Quentin Le Roux",
+          "Thales (France)"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Institut national de recherche en sciences et technologies du num\u00e9rique"
+        ],
+        [
+          "A5062906790",
+          "Teddy Furon",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
+        ]
+      ]
+    },
+    {
+      "t": "Efficient Deep-Learning-Based Decision Fusion for Adversarial Sensor Networks With Byzantine Attacks",
+      "y": 2025,
+      "c": 3,
+      "type": "article",
+      "doi": "https://doi.org/10.1109/jsen.2025.3566168",
+      "venue": "IEEE Sensors Journal",
+      "a": [
         [
           "A5046279472",
           "Kassem Kallas",
@@ -1060,29 +1120,9 @@
       ]
     },
     {
-      "t": "ROSE: A RObust and SEcure DNN Watermarking",
-      "y": 2022,
-      "c": 14,
-      "type": "conference-paper",
-      "doi": "https://doi.org/10.1109/wifs55849.2022.9975300",
-      "venue": "IEEE International Workshop on Information Forensics and Security",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
-        ],
-        [
-          "A5062906790",
-          "Teddy Furon",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
-        ]
-      ]
-    },
-    {
       "t": "Mixer: DNN Watermarking using Image Mixup",
       "y": 2023,
-      "c": 9,
+      "c": 10,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icassp49357.2023.10095332",
       "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
@@ -1102,7 +1142,7 @@
     {
       "t": "Adversarial Multimedia Forensics",
       "y": 2024,
-      "c": 7,
+      "c": 8,
       "type": "book",
       "doi": "https://doi.org/10.1007/978-3-031-49803-9",
       "venue": "Advances in information security",
@@ -1125,42 +1165,32 @@
       ]
     },
     {
-      "t": "A Double-Edged Sword: The Power of Two in Defending Against DNN Backdoor Attacks",
-      "y": 2024,
-      "c": 7,
+      "t": "Decision fusion with corrupted reports in multi-sensor networks: A game-theoretic approach",
+      "y": 2014,
+      "c": 12,
       "type": "conference-paper",
-      "doi": "https://doi.org/10.23919/eusipco63174.2024.10715340",
-      "venue": "European Signal Processing Conference (EUSIPCO)",
+      "doi": "https://doi.org/10.1109/cdc.2014.7039431",
+      "venue": "IEEE Conference on Decision and Control (CDC)",
       "a": [
         [
-          "A5015656596",
-          "Quentin Le Roux",
-          "Thales (France)"
+          "A5026258680",
+          "Andrea Abrardo",
+          "University of Siena"
+        ],
+        [
+          "A5007836692",
+          "Mauro Barni",
+          "University of Siena"
         ],
         [
           "A5046279472",
           "Kassem Kallas",
-          "Institut national de recherche en sciences et technologies du num\u00e9rique"
+          "University of Siena"
         ],
         [
-          "A5062906790",
-          "Teddy Furon",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
-        ]
-      ]
-    },
-    {
-      "t": "Efficient Deep-Learning-Based Decision Fusion for Adversarial Sensor Networks With Byzantine Attacks",
-      "y": 2025,
-      "c": 2,
-      "type": "article",
-      "doi": "https://doi.org/10.1109/jsen.2025.3566168",
-      "venue": "IEEE Sensors Journal",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Inserm"
+          "A5026139768",
+          "Benedetta Tondi",
+          "University of Siena"
         ]
       ]
     },
@@ -1192,7 +1222,7 @@
     {
       "t": "Information Fusion in Distributed Sensor Networks with Byzantines",
       "y": 2020,
-      "c": 11,
+      "c": 12,
       "type": "book",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3",
       "venue": "Signals and communication technology",
@@ -1220,39 +1250,9 @@
       ]
     },
     {
-      "t": "Decision fusion with corrupted reports in multi-sensor networks: A game-theoretic approach",
-      "y": 2014,
-      "c": 10,
-      "type": "conference-paper",
-      "doi": "https://doi.org/10.1109/cdc.2014.7039431",
-      "venue": "IEEE Conference on Decision and Control (CDC)",
-      "a": [
-        [
-          "A5026258680",
-          "Andrea Abrardo",
-          "University of Siena"
-        ],
-        [
-          "A5007836692",
-          "Mauro Barni",
-          "University of Siena"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "University of Siena"
-        ],
-        [
-          "A5026139768",
-          "Benedetta Tondi",
-          "University of Siena"
-        ]
-      ]
-    },
-    {
       "t": "FedCrypt: A Dynamic White-Box Watermarking Scheme for Homomorphic Federated Learning",
       "y": 2024,
-      "c": 5,
+      "c": 6,
       "type": "preprint",
       "doi": "https://doi.org/10.36227/techrxiv.172114666.63343276/v1",
       "venue": "TechRxiv",
@@ -1297,7 +1297,7 @@
     {
       "t": "A message passing approach for decision fusion in adversarial multi-sensor networks",
       "y": 2017,
-      "c": 6,
+      "c": 8,
       "type": "article",
       "doi": "https://doi.org/10.1016/j.inffus.2017.06.006",
       "venue": "Information Fusion",
@@ -1327,7 +1327,7 @@
     {
       "t": "Decision Fusion with Unbalanced Priors under Synchronized Byzantine Attacks: a Message-Passing Approach",
       "y": 2018,
-      "c": 5,
+      "c": 6,
       "type": "conference-paper",
       "doi": "https://doi.org/10.23919/apsipa.2018.8659667",
       "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
@@ -1357,7 +1357,7 @@
     {
       "t": "A Message Passing Approach for Decision Fusion of Hidden-Markov Observations in the presence of Synchronized Attacks",
       "y": 2017,
-      "c": 3,
+      "c": 4,
       "type": "conference-paper",
       "doi": null,
       "venue": "HAL",
@@ -1387,7 +1387,7 @@
     {
       "t": "Consensus Algorithm with Censored Data for Distributed Detection with Corrupted Measurements: A Game-Theoretic Approach",
       "y": 2016,
-      "c": 2,
+      "c": 3,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1007/978-3-319-47413-7_26",
       "venue": "Lecture notes in computer science",
@@ -1475,6 +1475,26 @@
       ]
     },
     {
+      "t": "Evaluaci\u00f3n del \u00c1rea de Solapamiento en Redes Wi-Fi Empleando Modelos de Propagaci\u00f3n para Interiores y Realizando Mediciones en el Sitio (Site Survey)",
+      "y": 2014,
+      "c": 1,
+      "type": "article",
+      "doi": null,
+      "venue": "Revista Polit\u00e9cnica",
+      "a": [
+        [
+          "A5037170311",
+          "Christian Jos\u00e9 Tipantu\u00f1a",
+          "Politecnico di Torino"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "University of Siena"
+        ]
+      ]
+    },
+    {
       "t": "A Game-Theoretic Framework for Optimum Decision Fusion in the Presence of Byzantines",
       "y": 2020,
       "c": 1,
@@ -1530,26 +1550,6 @@
         [
           "A5026139768",
           "Benedetta Tondi",
-          "University of Siena"
-        ]
-      ]
-    },
-    {
-      "t": "Evaluaci\u00f3n del \u00c1rea de Solapamiento en Redes Wi-Fi Empleando Modelos de Propagaci\u00f3n para Interiores y Realizando Mediciones en el Sitio (Site Survey)",
-      "y": 2014,
-      "c": 0,
-      "type": "article",
-      "doi": null,
-      "venue": "Revista Polit\u00e9cnica",
-      "a": [
-        [
-          "A5037170311",
-          "Christian Jos\u00e9 Tipantu\u00f1a",
-          "Politecnico di Torino"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
           "University of Siena"
         ]
       ]
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1360,
+    "citations": 1361,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1922,15 +1922,15 @@
       },
       {
         "year": 2024,
-        "cites": 277
+        "cites": 278
       },
       {
         "year": 2025,
-        "cites": 333
+        "cites": 340
       },
       {
         "year": 2026,
-        "cites": 311
+        "cites": 304
       }
     ],
     "by_year_source": "Google Scholar"
