@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1171,
+    "citations": 1179,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -78,28 +78,28 @@
       },
       {
         "year": 2022,
-        "cites": 97
+        "cites": 99
       },
       {
         "year": 2023,
-        "cites": 138
+        "cites": 140
       },
       {
         "year": 2024,
-        "cites": 214
+        "cites": 216
       },
       {
         "year": 2025,
-        "cites": 310
+        "cites": 311
       },
       {
         "year": 2026,
-        "cites": 296
+        "cites": 297
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-11",
+    "fetched": "2026-12-12",
     "citations": 1362,
     "h": 14,
     "i10": 17,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 643,
+      "c": 651,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
