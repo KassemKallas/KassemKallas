@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1179,
+    "citations": 1181,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -86,11 +86,11 @@
       },
       {
         "year": 2024,
-        "cites": 216
+        "cites": 217
       },
       {
         "year": 2025,
-        "cites": 311
+        "cites": 312
       },
       {
         "year": 2026,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2026-12-12",
-    "citations": 1362,
+    "fetched": "2026-12-13",
+    "citations": 1367,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -110,14 +110,14 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 765
+        "cites": 768
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:Y0pCki6q_DkC",
         "year": 2020,
         "publication": "2020 IEEE international workshop on information forensics and security (WIFS \u2026, 2020",
-        "cites": 160
+        "cites": 161
       },
       {
         "title": "A comprehensive survey on backdoor attacks and their defenses in face recognition systems",
@@ -159,7 +159,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M05iB0D1s5AC",
         "year": 2016,
         "publication": "Springer International Publishing, 2016",
-        "cites": 25
+        "cites": 26
       },
       {
         "title": "Luminance-based video backdoor attack against anti-spoofing rebroadcast detection",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 314
+        "cites": 319
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 651,
+      "c": 652,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -602,7 +602,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 149,
+      "c": 150,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1362,
+    "citations": 1367,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1930,7 +1930,7 @@
       },
       {
         "year": 2026,
-        "cites": 314
+        "cites": 319
       }
     ],
     "by_year_source": "Google Scholar"
