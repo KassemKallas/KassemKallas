@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1181,
+    "citations": 1183,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -90,16 +90,16 @@
       },
       {
         "year": 2025,
-        "cites": 312
+        "cites": 313
       },
       {
         "year": 2026,
-        "cites": 297
+        "cites": 298
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-14",
     "citations": 1367,
     "h": 14,
     "i10": 17,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 652,
+      "c": 653,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -602,7 +602,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 150,
+      "c": 151,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
