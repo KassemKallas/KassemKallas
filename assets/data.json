@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1183,
+    "citations": 1184,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -90,7 +90,7 @@
       },
       {
         "year": 2025,
-        "cites": 313
+        "cites": 314
       },
       {
         "year": 2026,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2026-12-14",
-    "citations": 1367,
+    "fetched": "2026-12-16",
+    "citations": 1371,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 768
+        "cites": 770
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -138,7 +138,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:ufrVoPGSRksC",
         "year": 2021,
         "publication": "2021 IEEE International Symposium on Dynamic Spectrum Access Networks \u2026, 2021",
-        "cites": 37
+        "cites": 39
       },
       {
         "title": "A game-theoretic framework for optimum decision fusion in the presence of Byzantines",
@@ -565,11 +565,11 @@
       },
       {
         "year": 2025,
-        "cites": 332
+        "cites": 326
       },
       {
         "year": 2026,
-        "cites": 319
+        "cites": 328
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 653,
+      "c": 654,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1367,
+    "citations": 1371,
     "h": 14,
     "i10": 17,
     "papers": 60,
@@ -1926,11 +1926,11 @@
       },
       {
         "year": 2025,
-        "cites": 332
+        "cites": 326
       },
       {
         "year": 2026,
-        "cites": 319
+        "cites": 328
       }
     ],
     "by_year_source": "Google Scholar"
