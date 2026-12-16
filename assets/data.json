@@ -34,12 +34,12 @@
     ]
   },
   "s2": {
-    "citations": 916,
+    "citations": 924,
     "h": 10,
     "papers": 43
   },
   "openalex": {
-    "citations": 1184,
+    "citations": 1186,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -90,7 +90,7 @@
       },
       {
         "year": 2025,
-        "cites": 314
+        "cites": 316
       },
       {
         "year": 2026,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 654,
+      "c": 655,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -777,7 +777,7 @@
     {
       "t": "Deep Learning for Path Loss Prediction in the 3.5 GHz CBRS Spectrum Band",
       "y": 2022,
-      "c": 29,
+      "c": 30,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wcnc51071.2022.9771737",
       "venue": "IEEE Wireless Communications and Networking Conference",
