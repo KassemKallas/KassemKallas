@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1186,
+    "citations": 1188,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -90,16 +90,16 @@
       },
       {
         "year": 2025,
-        "cites": 316
+        "cites": 317
       },
       {
         "year": 2026,
-        "cites": 298
+        "cites": 299
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-16",
+    "fetched": "2026-12-17",
     "citations": 1371,
     "h": 14,
     "i10": 17,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 655,
+      "c": 657,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1070,21 +1070,6 @@
       ]
     },
     {
-      "t": "Efficient Deep-Learning-Based Decision Fusion for Adversarial Sensor Networks With Byzantine Attacks",
-      "y": 2025,
-      "c": 3,
-      "type": "article",
-      "doi": "https://doi.org/10.1109/jsen.2025.3566168",
-      "venue": "IEEE Sensors Journal",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Inserm"
-        ]
-      ]
-    },
-    {
       "t": "TriniMark: A Robust Generative Speech Watermarking Method for Trinity-Level Traceability",
       "y": 2025,
       "c": 3,
@@ -1161,6 +1146,21 @@
           "A5045461052",
           "Alireza Jolfaei",
           "Flinders University"
+        ]
+      ]
+    },
+    {
+      "t": "Efficient Deep-Learning-Based Decision Fusion for Adversarial Sensor Networks With Byzantine Attacks",
+      "y": 2025,
+      "c": 3,
+      "type": "article",
+      "doi": "https://doi.org/10.1109/jsen.2025.3566168",
+      "venue": "IEEE Sensors Journal",
+      "a": [
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
         ]
       ]
     },
