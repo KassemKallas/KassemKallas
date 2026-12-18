@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1188,
+    "citations": 1189,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -94,12 +94,12 @@
       },
       {
         "year": 2026,
-        "cites": 299
+        "cites": 300
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-18",
     "citations": 1371,
     "h": 14,
     "i10": 17,
@@ -775,6 +775,41 @@
       ]
     },
     {
+      "t": "Deep Learning for Radar Signal Detection in the 3.5 GHz CBRS Band",
+      "y": 2021,
+      "c": 35,
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.1109/dyspan53946.2021.9677280",
+      "venue": "IEEE International Symposium on Dynamic Spectrum Access Networks",
+      "a": [
+        [
+          "A5017038926",
+          "Raied Caromi",
+          "National Institute of Standards and Technology"
+        ],
+        [
+          "A5020040253",
+          "Alex Lackpour",
+          "Drexel University"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "National Institute of Standards and Technology"
+        ],
+        [
+          "A5003918071",
+          "Thao T. Nguyen",
+          "National Institute of Standards and Technology"
+        ],
+        [
+          "A5077761543",
+          "Michael R. Souryal",
+          "National Institute of Standards and Technology"
+        ]
+      ]
+    },
+    {
       "t": "Deep Learning for Path Loss Prediction in the 3.5 GHz CBRS Spectrum Band",
       "y": 2022,
       "c": 30,
@@ -831,41 +866,6 @@
           "A5062906790",
           "Teddy Furon",
           "Institut national de recherche en sciences et technologies du num\u00e9rique"
-        ]
-      ]
-    },
-    {
-      "t": "Deep Learning for Radar Signal Detection in the 3.5 GHz CBRS Band",
-      "y": 2021,
-      "c": 34,
-      "type": "conference-paper",
-      "doi": "https://doi.org/10.1109/dyspan53946.2021.9677280",
-      "venue": "IEEE International Symposium on Dynamic Spectrum Access Networks",
-      "a": [
-        [
-          "A5017038926",
-          "Raied Caromi",
-          "National Institute of Standards and Technology"
-        ],
-        [
-          "A5020040253",
-          "Alex Lackpour",
-          "Drexel University"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "National Institute of Standards and Technology"
-        ],
-        [
-          "A5003918071",
-          "Thao T. Nguyen",
-          "National Institute of Standards and Technology"
-        ],
-        [
-          "A5077761543",
-          "Michael R. Souryal",
-          "National Institute of Standards and Technology"
         ]
       ]
     },
@@ -1070,41 +1070,6 @@
       ]
     },
     {
-      "t": "TriniMark: A Robust Generative Speech Watermarking Method for Trinity-Level Traceability",
-      "y": 2025,
-      "c": 3,
-      "type": "preprint",
-      "doi": "https://doi.org/10.48550/arxiv.2504.20532",
-      "venue": "arXiv",
-      "a": [
-        [
-          "A5100616715",
-          "Yue Li",
-          ""
-        ],
-        [
-          "A5106481242",
-          "Weizhi Liu",
-          ""
-        ],
-        [
-          "A5166039039",
-          "Kaiqing Lin",
-          ""
-        ],
-        [
-          "A5034780150",
-          "Dongdong Lin",
-          ""
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          ""
-        ]
-      ]
-    },
-    {
       "t": "Mixer: DNN Watermarking using Image Mixup",
       "y": 2023,
       "c": 10,
@@ -1165,42 +1130,47 @@
       ]
     },
     {
+      "t": "TriniMark: A Robust Generative Speech Watermarking Method for Trinity-Level Traceability",
+      "y": 2025,
+      "c": 3,
+      "type": "preprint",
+      "doi": "https://doi.org/10.48550/arxiv.2504.20532",
+      "venue": "arXiv",
+      "a": [
+        [
+          "A5100616715",
+          "Yue Li",
+          ""
+        ],
+        [
+          "A5106481242",
+          "Weizhi Liu",
+          ""
+        ],
+        [
+          "A5166039039",
+          "Kaiqing Lin",
+          ""
+        ],
+        [
+          "A5034780150",
+          "Dongdong Lin",
+          ""
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          ""
+        ]
+      ]
+    },
+    {
       "t": "Decision fusion with corrupted reports in multi-sensor networks: A game-theoretic approach",
       "y": 2014,
       "c": 12,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/cdc.2014.7039431",
       "venue": "IEEE Conference on Decision and Control (CDC)",
-      "a": [
-        [
-          "A5026258680",
-          "Andrea Abrardo",
-          "University of Siena"
-        ],
-        [
-          "A5007836692",
-          "Mauro Barni",
-          "University of Siena"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "University of Siena"
-        ],
-        [
-          "A5026139768",
-          "Benedetta Tondi",
-          "University of Siena"
-        ]
-      ]
-    },
-    {
-      "t": "Information Fusion in Distributed Sensor Networks with Byzantines",
-      "y": 2020,
-      "c": 12,
-      "type": "book",
-      "doi": "https://doi.org/10.1007/978-981-32-9001-3",
-      "venue": "Signals and communication technology",
       "a": [
         [
           "A5026258680",
@@ -1291,6 +1261,36 @@
           "A5116772153",
           "Hichem Faraoun",
           "Inserm"
+        ]
+      ]
+    },
+    {
+      "t": "Information Fusion in Distributed Sensor Networks with Byzantines",
+      "y": 2020,
+      "c": 12,
+      "type": "book",
+      "doi": "https://doi.org/10.1007/978-981-32-9001-3",
+      "venue": "Signals and communication technology",
+      "a": [
+        [
+          "A5026258680",
+          "Andrea Abrardo",
+          "University of Siena"
+        ],
+        [
+          "A5007836692",
+          "Mauro Barni",
+          "University of Siena"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "University of Siena"
+        ],
+        [
+          "A5026139768",
+          "Benedetta Tondi",
+          "University of Siena"
         ]
       ]
     },
