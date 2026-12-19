@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1189,
+    "citations": 1192,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -78,7 +78,7 @@
       },
       {
         "year": 2022,
-        "cites": 99
+        "cites": 100
       },
       {
         "year": 2023,
@@ -94,15 +94,15 @@
       },
       {
         "year": 2026,
-        "cites": 300
+        "cites": 302
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-18",
-    "citations": 1371,
+    "fetched": "2026-12-19",
+    "citations": 1378,
     "h": 14,
-    "i10": 17,
+    "i10": 18,
     "papers": 60,
     "articles": [
       {
@@ -110,14 +110,14 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 770
+        "cites": 774
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:Y0pCki6q_DkC",
         "year": 2020,
         "publication": "2020 IEEE international workshop on information forensics and security (WIFS \u2026, 2020",
-        "cites": 161
+        "cites": 162
       },
       {
         "title": "A comprehensive survey on backdoor attacks and their defenses in face recognition systems",
@@ -218,18 +218,18 @@
         "cites": 11
       },
       {
+        "title": "Energy backdoor attack to deep neural networks",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M3NEmzRMIkIC",
+        "year": 2025,
+        "publication": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and \u2026, 2025",
+        "cites": 10
+      },
+      {
         "title": "A double-edged sword: The power of two in defending against dnn backdoor attacks",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:QIV2ME_5wuYC",
         "year": 2024,
         "publication": "2024 32nd European Signal Processing Conference (EUSIPCO), 2007-2011, 2024",
         "cites": 10
-      },
-      {
-        "title": "Energy backdoor attack to deep neural networks",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M3NEmzRMIkIC",
-        "year": 2025,
-        "publication": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and \u2026, 2025",
-        "cites": 9
       },
       {
         "title": "A message passing approach for decision fusion in adversarial multi-sensor networks",
@@ -295,6 +295,13 @@
         "cites": 2
       },
       {
+        "title": "A Zero\u2011Sum Game\u2011Theoretic Analysis for Cost\u2011Aware Backdoor Attacks and Defenses in Deep Learning",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:SeFeTyx0c_EC",
+        "year": 2025,
+        "publication": "Journal of Intelligent Communication 4 (2), 74-92, 2025",
+        "cites": 2
+      },
+      {
         "title": "Efficient deep-learning-based decision fusion for adversarial sensor networks with Byzantine attacks",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:lSLTfruPkqcC",
         "year": 2025,
@@ -313,13 +320,6 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:3s1wT3WcHBgC",
         "year": 2026,
         "publication": "",
-        "cites": 1
-      },
-      {
-        "title": "A Zero\u2011Sum Game\u2011Theoretic Analysis for Cost\u2011Aware Backdoor Attacks and Defenses in Deep Learning",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:SeFeTyx0c_EC",
-        "year": 2025,
-        "publication": "Journal of Intelligent Communication 4 (2), 74-92, 2025",
         "cites": 1
       },
       {
@@ -565,11 +565,11 @@
       },
       {
         "year": 2025,
-        "cites": 326
+        "cites": 329
       },
       {
         "year": 2026,
-        "cites": 328
+        "cites": 331
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 657,
+      "c": 659,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -602,7 +602,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 151,
+      "c": 152,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
@@ -712,7 +712,7 @@
     {
       "t": "On the Transferability of Adversarial Examples against CNN-based Image Forensics",
       "y": 2019,
-      "c": 47,
+      "c": 48,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icassp.2019.8683772",
       "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
@@ -1090,31 +1090,6 @@
       ]
     },
     {
-      "t": "Adversarial Multimedia Forensics",
-      "y": 2024,
-      "c": 8,
-      "type": "book",
-      "doi": "https://doi.org/10.1007/978-3-031-49803-9",
-      "venue": "Advances in information security",
-      "a": [
-        [
-          "A5014302355",
-          "Ehsan Nowroozi",
-          "Ravensbourne University London"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Institut national de recherche en sciences et technologies du num\u00e9rique"
-        ],
-        [
-          "A5045461052",
-          "Alireza Jolfaei",
-          "Flinders University"
-        ]
-      ]
-    },
-    {
       "t": "Efficient Deep-Learning-Based Decision Fusion for Adversarial Sensor Networks With Byzantine Attacks",
       "y": 2025,
       "c": 3,
@@ -1191,6 +1166,31 @@
           "A5026139768",
           "Benedetta Tondi",
           "University of Siena"
+        ]
+      ]
+    },
+    {
+      "t": "Adversarial Multimedia Forensics",
+      "y": 2024,
+      "c": 7,
+      "type": "book",
+      "doi": "https://doi.org/10.1007/978-3-031-49803-9",
+      "venue": "Advances in information security",
+      "a": [
+        [
+          "A5014302355",
+          "Ehsan Nowroozi",
+          "Ravensbourne University London"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Institut national de recherche en sciences et technologies du num\u00e9rique"
+        ],
+        [
+          "A5045461052",
+          "Alireza Jolfaei",
+          "Flinders University"
         ]
       ]
     },
@@ -1882,9 +1882,9 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1371,
+    "citations": 1378,
     "h": 14,
-    "i10": 17,
+    "i10": 18,
     "papers": 60,
     "papers_source": "Google Scholar",
     "by_year": [
@@ -1926,11 +1926,11 @@
       },
       {
         "year": 2025,
-        "cites": 326
+        "cites": 329
       },
       {
         "year": 2026,
-        "cites": 328
+        "cites": 331
       }
     ],
     "by_year_source": "Google Scholar"
