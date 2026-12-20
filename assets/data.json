@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1192,
+    "citations": 1193,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -94,12 +94,12 @@
       },
       {
         "year": 2026,
-        "cites": 302
+        "cites": 303
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-19",
+    "fetched": "2026-12-20",
     "citations": 1378,
     "h": 14,
     "i10": 18,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 659,
+      "c": 660,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1070,26 +1070,6 @@
       ]
     },
     {
-      "t": "Mixer: DNN Watermarking using Image Mixup",
-      "y": 2023,
-      "c": 10,
-      "type": "conference-paper",
-      "doi": "https://doi.org/10.1109/icassp49357.2023.10095332",
-      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
-        ],
-        [
-          "A5062906790",
-          "Teddy Furon",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
-        ]
-      ]
-    },
-    {
       "t": "Efficient Deep-Learning-Based Decision Fusion for Adversarial Sensor Networks With Byzantine Attacks",
       "y": 2025,
       "c": 3,
@@ -1136,6 +1116,26 @@
           "A5046279472",
           "Kassem Kallas",
           ""
+        ]
+      ]
+    },
+    {
+      "t": "Mixer: DNN Watermarking using Image Mixup",
+      "y": 2023,
+      "c": 10,
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.1109/icassp49357.2023.10095332",
+      "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+      "a": [
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
+        ],
+        [
+          "A5062906790",
+          "Teddy Furon",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
         ]
       ]
     },
