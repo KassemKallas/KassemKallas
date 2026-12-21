@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1193,
+    "citations": 1195,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -90,17 +90,17 @@
       },
       {
         "year": 2025,
-        "cites": 317
+        "cites": 318
       },
       {
         "year": 2026,
-        "cites": 303
+        "cites": 304
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-20",
-    "citations": 1378,
+    "fetched": "2026-12-21",
+    "citations": 1382,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -110,27 +110,27 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 774
+        "cites": 775
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:Y0pCki6q_DkC",
         "year": 2020,
         "publication": "2020 IEEE international workshop on information forensics and security (WIFS \u2026, 2020",
-        "cites": 162
-      },
-      {
-        "title": "A comprehensive survey on backdoor attacks and their defenses in face recognition systems",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:4TOpqqG69KYC",
-        "year": 2024,
-        "publication": "IEEE Access 12, 47433-47468, 2024",
-        "cites": 51
+        "cites": 164
       },
       {
         "title": "On the transferability of adversarial examples against CNN-based image forensics",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:5nxA0vEk-isC",
         "year": 2019,
         "publication": "ICASSP 2019-2019 IEEE International Conference on Acoustics, Speech and \u2026, 2019",
+        "cites": 52
+      },
+      {
+        "title": "A comprehensive survey on backdoor attacks and their defenses in face recognition systems",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:4TOpqqG69KYC",
+        "year": 2024,
+        "publication": "IEEE Access 12, 47433-47468, 2024",
         "cites": 51
       },
       {
@@ -529,7 +529,7 @@
     "by_year": [
       {
         "year": 2016,
-        "cites": 8
+        "cites": 7
       },
       {
         "year": 2017,
@@ -557,19 +557,19 @@
       },
       {
         "year": 2023,
-        "cites": 178
+        "cites": 179
       },
       {
         "year": 2024,
-        "cites": 277
+        "cites": 280
       },
       {
         "year": 2025,
-        "cites": 329
+        "cites": 328
       },
       {
         "year": 2026,
-        "cites": 331
+        "cites": 333
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 660,
+      "c": 661,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -602,7 +602,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 152,
+      "c": 153,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1378,
+    "citations": 1382,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -1890,7 +1890,7 @@
     "by_year": [
       {
         "year": 2016,
-        "cites": 8
+        "cites": 7
       },
       {
         "year": 2017,
@@ -1918,19 +1918,19 @@
       },
       {
         "year": 2023,
-        "cites": 178
+        "cites": 179
       },
       {
         "year": 2024,
-        "cites": 277
+        "cites": 280
       },
       {
         "year": 2025,
-        "cites": 329
+        "cites": 328
       },
       {
         "year": 2026,
-        "cites": 331
+        "cites": 333
       }
     ],
     "by_year_source": "Google Scholar"
