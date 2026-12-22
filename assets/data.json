@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1195,
+    "citations": 1196,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -94,13 +94,13 @@
       },
       {
         "year": 2026,
-        "cites": 304
+        "cites": 305
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-21",
-    "citations": 1382,
+    "fetched": "2026-12-22",
+    "citations": 1384,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 775
+        "cites": 777
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 333
+        "cites": 335
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 661,
+      "c": 662,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1382,
+    "citations": 1384,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -1930,7 +1930,7 @@
       },
       {
         "year": 2026,
-        "cites": 333
+        "cites": 335
       }
     ],
     "by_year_source": "Google Scholar"
