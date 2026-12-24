@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1196,
+    "citations": 1198,
     "works": 48,
     "h": 12,
     "i10": 14,
@@ -78,7 +78,7 @@
       },
       {
         "year": 2022,
-        "cites": 100
+        "cites": 101
       },
       {
         "year": 2023,
@@ -94,12 +94,12 @@
       },
       {
         "year": 2026,
-        "cites": 305
+        "cites": 306
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-24",
     "citations": 1384,
     "h": 14,
     "i10": 18,
@@ -529,7 +529,7 @@
     "by_year": [
       {
         "year": 2016,
-        "cites": 7
+        "cites": 8
       },
       {
         "year": 2017,
@@ -557,7 +557,7 @@
       },
       {
         "year": 2023,
-        "cites": 179
+        "cites": 178
       },
       {
         "year": 2024,
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 662,
+      "c": 663,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -712,7 +712,7 @@
     {
       "t": "On the Transferability of Adversarial Examples against CNN-based Image Forensics",
       "y": 2019,
-      "c": 48,
+      "c": 49,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icassp.2019.8683772",
       "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
@@ -1175,7 +1175,7 @@
       "c": 7,
       "type": "book",
       "doi": "https://doi.org/10.1007/978-3-031-49803-9",
-      "venue": "Advances in information security",
+      "venue": "Advances in Information Security",
       "a": [
         [
           "A5014302355",
@@ -1270,7 +1270,7 @@
       "c": 12,
       "type": "book",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1390,7 +1390,7 @@
       "c": 3,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1007/978-3-319-47413-7_26",
-      "venue": "Lecture notes in computer science",
+      "venue": "Lecture Notes in Computer Science",
       "a": [
         [
           "A5046279472",
@@ -1420,7 +1420,7 @@
       "c": 2,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_2",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1450,7 +1450,7 @@
       "c": 2,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_4",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1500,7 +1500,7 @@
       "c": 1,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_5",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1530,7 +1530,7 @@
       "c": 1,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_3",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1605,7 +1605,7 @@
       "c": 0,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_6",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1635,7 +1635,7 @@
       "c": 0,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_7",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1665,7 +1665,7 @@
       "c": 0,
       "type": "book-chapter",
       "doi": "https://doi.org/10.1007/978-981-32-9001-3_1",
-      "venue": "Signals and communication technology",
+      "venue": "Signals and Communication Technology",
       "a": [
         [
           "A5026258680",
@@ -1890,7 +1890,7 @@
     "by_year": [
       {
         "year": 2016,
-        "cites": 7
+        "cites": 8
       },
       {
         "year": 2017,
@@ -1918,7 +1918,7 @@
       },
       {
         "year": 2023,
-        "cites": 179
+        "cites": 178
       },
       {
         "year": 2024,
