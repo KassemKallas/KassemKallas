@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2026-12-24",
-    "citations": 1384,
+    "fetched": "2026-12-25",
+    "citations": 1383,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -159,7 +159,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M05iB0D1s5AC",
         "year": 2016,
         "publication": "Springer International Publishing, 2016",
-        "cites": 26
+        "cites": 25
       },
       {
         "title": "Luminance-based video backdoor attack against anti-spoofing rebroadcast detection",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 335
+        "cites": 333
       }
     ]
   },
@@ -1882,7 +1882,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1384,
+    "citations": 1383,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -1930,7 +1930,7 @@
       },
       {
         "year": 2026,
-        "cites": 335
+        "cites": 333
       }
     ],
     "by_year_source": "Google Scholar"
