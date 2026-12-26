@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,8 +39,8 @@
     "papers": 43
   },
   "openalex": {
-    "citations": 1198,
-    "works": 48,
+    "citations": 1200,
+    "works": 50,
     "h": 12,
     "i10": 14,
     "by_year": [
@@ -94,13 +94,13 @@
       },
       {
         "year": 2026,
-        "cites": 306
+        "cites": 308
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-25",
-    "citations": 1383,
+    "fetched": "2026-12-26",
+    "citations": 1384,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 777
+        "cites": 778
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -569,7 +569,7 @@
       },
       {
         "year": 2026,
-        "cites": 333
+        "cites": 334
       }
     ]
   },
@@ -577,7 +577,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 663,
+      "c": 665,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -775,6 +775,36 @@
       ]
     },
     {
+      "t": "Deep Learning for Path Loss Prediction in the 3.5 GHz CBRS Spectrum Band",
+      "y": 2022,
+      "c": 30,
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.1109/wcnc51071.2022.9771737",
+      "venue": "IEEE Wireless Communications and Networking Conference",
+      "a": [
+        [
+          "A5003918071",
+          "Thao T. Nguyen",
+          "National Institute of Standards and Technology"
+        ],
+        [
+          "A5017038926",
+          "Raied Caromi",
+          "National Institute of Standards and Technology"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "National Institute of Standards and Technology"
+        ],
+        [
+          "A5077761543",
+          "Michael R. Souryal",
+          "National Institute of Standards and Technology"
+        ]
+      ]
+    },
+    {
       "t": "Deep Learning for Radar Signal Detection in the 3.5 GHz CBRS Band",
       "y": 2021,
       "c": 35,
@@ -800,36 +830,6 @@
         [
           "A5003918071",
           "Thao T. Nguyen",
-          "National Institute of Standards and Technology"
-        ],
-        [
-          "A5077761543",
-          "Michael R. Souryal",
-          "National Institute of Standards and Technology"
-        ]
-      ]
-    },
-    {
-      "t": "Deep Learning for Path Loss Prediction in the 3.5 GHz CBRS Spectrum Band",
-      "y": 2022,
-      "c": 30,
-      "type": "conference-paper",
-      "doi": "https://doi.org/10.1109/wcnc51071.2022.9771737",
-      "venue": "IEEE Wireless Communications and Networking Conference",
-      "a": [
-        [
-          "A5003918071",
-          "Thao T. Nguyen",
-          "National Institute of Standards and Technology"
-        ],
-        [
-          "A5017038926",
-          "Raied Caromi",
-          "National Institute of Standards and Technology"
-        ],
-        [
-          "A5046279472",
-          "Kassem Kallas",
           "National Institute of Standards and Technology"
         ],
         [
@@ -1878,11 +1878,71 @@
           "Inserm"
         ]
       ]
+    },
+    {
+      "t": "BLEND: Backdoor Learning via Ambiguity-DrivEN Triggers with Durable Persistence in Federated Learning",
+      "y": 2026,
+      "c": 0,
+      "type": "article",
+      "doi": "https://doi.org/10.1109/tai.2026.3768119",
+      "venue": "IEEE Transactions on Artificial Intelligence",
+      "a": [
+        [
+          "A5116772153",
+          "Hichem Faraoun",
+          "IMT Atlantique"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ],
+        [
+          "A5170897439",
+          "Mehdi Ben-Ghali",
+          "Inserm"
+        ],
+        [
+          "A5062289182",
+          "Gouenou Coatrieux",
+          "IMT Atlantique"
+        ],
+        [
+          "A5069264855",
+          "Reda Bellafqira",
+          "IMT Atlantique"
+        ]
+      ]
+    },
+    {
+      "t": "One Patient, Many Channels: Composing Per-Patient Re-Identification Risk Across the Outputs of Clinical Retrieval-Augmented Generation",
+      "y": 2026,
+      "c": 0,
+      "type": "article",
+      "doi": "https://doi.org/10.3390/electronics0004777412",
+      "venue": "Electronics",
+      "a": [
+        [
+          "A5115456062",
+          "P.I. Zamroz",
+          "Lviv Polytechnic National University"
+        ],
+        [
+          "A5043411973",
+          "Sandrine Vaton",
+          "IMT Atlantique"
+        ],
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ]
+      ]
     }
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1383,
+    "citations": 1384,
     "h": 14,
     "i10": 18,
     "papers": 60,
@@ -1930,7 +1990,7 @@
       },
       {
         "year": 2026,
-        "cites": 333
+        "cites": 334
       }
     ],
     "by_year_source": "Google Scholar"
