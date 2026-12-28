@@ -45,17 +45,17 @@ I study how AI systems are attacked and how to make them hold: backdoor and data
 - `2026` [Performance Characterizations of a Simultaneous" AND"-" OR" Gates System Dependent on a Parallel-Series SOA-MZIs Combination](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:rO6llkc54NcC) · *Journal of Electronics and Electrical Engineering*
 - `2026` [A Durable Backdoor Attack on Medical Imaging via Federated Learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:u_35RYKgDlwC) · *Opening the Personal Gate between Technology and Health Care…*
 - `2026` [GHOST: GAN-Harnessed Optimization for Strategic Backdoor Persistence with Future Update Anticipation in Non-IID Federated Learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:3s1wT3WcHBgC)
+- `2026` [BLEND: Backdoor Learning via Ambiguity-DrivEN Triggers with Durable Persistence in Federated Learning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:yD5IFk8b50cC) · *IEEE Transactions on Artificial Intelligence*
 - `2026` [Experimental Demonstration and Linewidth Analysis of Dual-Cascaded All-Optical and Electro-Optical SOA-MZI Mixers for Concurrent Up and Down Frequency Mixing](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:cFHS6HbyZ2cC) · *Insights of Electrical Engineering and Technology*
 - `2026` [Turning Distillation against Obfuscation: A Recovery Framework for DNN White-Box Watermarks](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:fPk4N6BV_jEC) · *Proceedings of the 2026 ACM Workshop on Information Hiding and…*
-- `2026` [ROSE: Extended Evaluation of RObust and SEcure Black-Box DNN Watermarking](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:zA6iFVUQeVQC) · *IEEE Transactions on Dependable and Secure Computing*
 
 **Most cited**
 
-- `2019` [A new backdoor attack in cnns by training set corruption without label poisoning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC) · *IEEE International Conference on Image Processing* · **778 citations**
+- `2019` [A new backdoor attack in cnns by training set corruption without label poisoning](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC) · *IEEE International Conference on Image Processing* · **781 citations**
 - `2020` [CNN detection of GAN-generated face images based on cross-band co-occurrences analysis](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:Y0pCki6q_DkC) · *IEEE international workshop on information forensics and security (WIFS…* · **164 citations**
 - `2019` [On the transferability of adversarial examples against CNN-based image forensics](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:5nxA0vEk-isC) · *ICASSP 2019-2019 IEEE International Conference on Acoustics, Speech and…* · **52 citations**
 
-<sub>Updated automatically from Google Scholar on 2026-12-27.</sub>
+<sub>Updated automatically from Google Scholar on 2026-12-28.</sub>
 <!--PUBS:END-->
 
 ### Highlights
