@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -36,7 +36,7 @@
   "s2": {
     "citations": 924,
     "h": 10,
-    "papers": 43
+    "papers": 45
   },
   "openalex": {
     "citations": 1200,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2026-12-29",
-    "citations": 1387,
+    "fetched": "2026-12-30",
+    "citations": 1391,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -159,7 +159,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M05iB0D1s5AC",
         "year": 2016,
         "publication": "Springer International Publishing, 2016",
-        "cites": 25
+        "cites": 26
       },
       {
         "title": "Luminance-based video backdoor attack against anti-spoofing rebroadcast detection",
@@ -197,6 +197,13 @@
         "cites": 14
       },
       {
+        "title": "Information Fusion in Distributed Sensor Networks with Byzantines",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:kNdYIx-mwKoC",
+        "year": 2021,
+        "publication": "Springer, 2021",
+        "cites": 14
+      },
+      {
         "title": "Decision fusion with corrupted reports in multi-sensor networks: A game-theoretic approach",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:LkGwnXOMwfcC",
         "year": 2014,
@@ -204,11 +211,11 @@
         "cites": 14
       },
       {
-        "title": "Information Fusion in Distributed Sensor Networks with Byzantines",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:kNdYIx-mwKoC",
-        "year": 2021,
-        "publication": "Springer, 2021",
-        "cites": 13
+        "title": "Energy backdoor attack to deep neural networks",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M3NEmzRMIkIC",
+        "year": 2025,
+        "publication": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and \u2026, 2025",
+        "cites": 11
       },
       {
         "title": "Restore: Exploring a black-box defense against dnn backdoors using rare event simulation",
@@ -216,13 +223,6 @@
         "year": 2024,
         "publication": "2024 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML), 286-308, 2024",
         "cites": 11
-      },
-      {
-        "title": "Energy backdoor attack to deep neural networks",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M3NEmzRMIkIC",
-        "year": 2025,
-        "publication": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and \u2026, 2025",
-        "cites": 10
       },
       {
         "title": "A double-edged sword: The power of two in defending against dnn backdoor attacks",
@@ -239,18 +239,18 @@
         "cites": 9
       },
       {
+        "title": "Flare: Federated learning attack via robust expectation-based backdooring using gan",
+        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:2P1L_qKh6hAC",
+        "year": 2025,
+        "publication": "2025 International Conference on Emerging Technologies and Computing (IC_ETC \u2026, 2025",
+        "cites": 7
+      },
+      {
         "title": "FedCrypt: A dynamic white-box watermarking scheme for homomorphic federated learning",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:Wp0gIr-vW9MC",
         "year": 2024,
         "publication": "",
         "cites": 7
-      },
-      {
-        "title": "Flare: Federated learning attack via robust expectation-based backdooring using gan",
-        "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:2P1L_qKh6hAC",
-        "year": 2025,
-        "publication": "2025 International Conference on Emerging Technologies and Computing (IC_ETC \u2026, 2025",
-        "cites": 6
       },
       {
         "title": "RoSe-Mix: Robust and secure deep neural network watermarking in black-box settings via image Mixup",
@@ -382,7 +382,7 @@
         "title": "BLEND: Backdoor Learning via Ambiguity-DrivEN Triggers with Durable Persistence in Federated Learning",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:yD5IFk8b50cC",
         "year": 2026,
-        "publication": "IEEE Transactions on Artificial Intelligence 1 (01), 1-15, 2026",
+        "publication": "IEEE Transactions on Artificial Intelligence, 2026",
         "cites": 0
       },
       {
@@ -576,7 +576,7 @@
       },
       {
         "year": 2026,
-        "cites": 335
+        "cites": 339
       }
     ]
   },
@@ -1949,7 +1949,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1387,
+    "citations": 1391,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -1997,7 +1997,7 @@
       },
       {
         "year": 2026,
-        "cites": 335
+        "cites": 339
       }
     ],
     "by_year_source": "Google Scholar"
