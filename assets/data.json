@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 45
   },
   "openalex": {
-    "citations": 1200,
+    "citations": 1202,
     "works": 50,
     "h": 12,
     "i10": 14,
@@ -94,13 +94,13 @@
       },
       {
         "year": 2026,
-        "cites": 308
+        "cites": 310
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-30",
-    "citations": 1391,
+    "fetched": "2026-12-31",
+    "citations": 1388,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 781
+        "cites": 780
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -131,7 +131,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:4TOpqqG69KYC",
         "year": 2024,
         "publication": "IEEE Access 12, 47433-47468, 2024",
-        "cites": 51
+        "cites": 50
       },
       {
         "title": "Deep learning for radar signal detection in the 3.5 GHz CBRS band",
@@ -159,7 +159,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M05iB0D1s5AC",
         "year": 2016,
         "publication": "Springer International Publishing, 2016",
-        "cites": 26
+        "cites": 25
       },
       {
         "title": "Luminance-based video backdoor attack against anti-spoofing rebroadcast detection",
@@ -572,11 +572,11 @@
       },
       {
         "year": 2025,
-        "cites": 329
+        "cites": 330
       },
       {
         "year": 2026,
-        "cites": 339
+        "cites": 333
       }
     ]
   },
@@ -584,7 +584,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 665,
+      "c": 667,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1002,6 +1002,26 @@
       ]
     },
     {
+      "t": "ROSE: A RObust and SEcure DNN Watermarking",
+      "y": 2022,
+      "c": 16,
+      "type": "conference-paper",
+      "doi": "https://doi.org/10.1109/wifs55849.2022.9975300",
+      "venue": "IEEE International Workshop on Information Forensics and Security",
+      "a": [
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
+        ],
+        [
+          "A5062906790",
+          "Teddy Furon",
+          "Centre Inria de l'Universit\u00e9 de Rennes"
+        ]
+      ]
+    },
+    {
       "t": "FLARE: Federated Learning Attack via Robust Expectation-Based Backdooring Using GAN",
       "y": 2025,
       "c": 4,
@@ -1028,26 +1048,6 @@
           "A5046279472",
           "Kassem Kallas",
           "Inserm"
-        ]
-      ]
-    },
-    {
-      "t": "ROSE: A RObust and SEcure DNN Watermarking",
-      "y": 2022,
-      "c": 16,
-      "type": "conference-paper",
-      "doi": "https://doi.org/10.1109/wifs55849.2022.9975300",
-      "venue": "IEEE International Workshop on Information Forensics and Security",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
-        ],
-        [
-          "A5062906790",
-          "Teddy Furon",
-          "Centre Inria de l'Universit\u00e9 de Rennes"
         ]
       ]
     },
@@ -1949,7 +1949,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1391,
+    "citations": 1388,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -1993,11 +1993,11 @@
       },
       {
         "year": 2025,
-        "cites": 329
+        "cites": 330
       },
       {
         "year": 2026,
-        "cites": 339
+        "cites": 333
       }
     ],
     "by_year_source": "Google Scholar"
