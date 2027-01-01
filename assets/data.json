@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 45
   },
   "openalex": {
-    "citations": 1202,
+    "citations": 1203,
     "works": 50,
     "h": 12,
     "i10": 14,
@@ -94,13 +94,13 @@
       },
       {
         "year": 2026,
-        "cites": 310
+        "cites": 311
       }
     ]
   },
   "scholar": {
-    "fetched": "2026-12-31",
-    "citations": 1388,
+    "fetched": "2027-01-01",
+    "citations": 1389,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -138,7 +138,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:ufrVoPGSRksC",
         "year": 2021,
         "publication": "2021 IEEE International Symposium on Dynamic Spectrum Access Networks \u2026, 2021",
-        "cites": 39
+        "cites": 40
       },
       {
         "title": "A game-theoretic framework for optimum decision fusion in the presence of Byzantines",
@@ -576,7 +576,7 @@
       },
       {
         "year": 2026,
-        "cites": 333
+        "cites": 336
       }
     ]
   },
@@ -609,7 +609,7 @@
     {
       "t": "CNN Detection of GAN-Generated Face Images based on Cross-Band Co-occurrences Analysis",
       "y": 2020,
-      "c": 153,
+      "c": 154,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/wifs49906.2020.9360905",
       "venue": "IEEE International Workshop on Information Forensics and Security",
@@ -1247,31 +1247,6 @@
       ]
     },
     {
-      "t": "A Zero\u2011Sum Game\u2011Theoretic Analysis for Cost\u2011Aware Backdoor Attacks and Defenses in Deep Learning",
-      "y": 2025,
-      "c": 2,
-      "type": "article",
-      "doi": "https://doi.org/10.54963/jic.v4i2.1576",
-      "venue": "Journal of Intelligent Communication",
-      "a": [
-        [
-          "A5046279472",
-          "Kassem Kallas",
-          "Inserm"
-        ],
-        [
-          "A5120336314",
-          "Carine Tannous",
-          "Inserm"
-        ],
-        [
-          "A5116772153",
-          "Hichem Faraoun",
-          "Inserm"
-        ]
-      ]
-    },
-    {
       "t": "Information Fusion in Distributed Sensor Networks with Byzantines",
       "y": 2020,
       "c": 12,
@@ -1298,6 +1273,31 @@
           "A5026139768",
           "Benedetta Tondi",
           "University of Siena"
+        ]
+      ]
+    },
+    {
+      "t": "A Zero\u2011Sum Game\u2011Theoretic Analysis for Cost\u2011Aware Backdoor Attacks and Defenses in Deep Learning",
+      "y": 2025,
+      "c": 2,
+      "type": "article",
+      "doi": "https://doi.org/10.54963/jic.v4i2.1576",
+      "venue": "Journal of Intelligent Communication",
+      "a": [
+        [
+          "A5046279472",
+          "Kassem Kallas",
+          "Inserm"
+        ],
+        [
+          "A5120336314",
+          "Carine Tannous",
+          "Inserm"
+        ],
+        [
+          "A5116772153",
+          "Hichem Faraoun",
+          "Inserm"
         ]
       ]
     },
@@ -1949,7 +1949,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1388,
+    "citations": 1389,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -1997,7 +1997,7 @@
       },
       {
         "year": 2026,
-        "cites": 333
+        "cites": 336
       }
     ],
     "by_year_source": "Google Scholar"
