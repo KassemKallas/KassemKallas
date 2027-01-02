@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "github": {
     "repos": 22,
     "stars": 28,
@@ -39,7 +39,7 @@
     "papers": 45
   },
   "openalex": {
-    "citations": 1203,
+    "citations": 1201,
     "works": 50,
     "h": 12,
     "i10": 14,
@@ -78,7 +78,7 @@
       },
       {
         "year": 2022,
-        "cites": 101
+        "cites": 100
       },
       {
         "year": 2023,
@@ -86,7 +86,7 @@
       },
       {
         "year": 2024,
-        "cites": 217
+        "cites": 216
       },
       {
         "year": 2025,
@@ -99,8 +99,8 @@
     ]
   },
   "scholar": {
-    "fetched": "2027-01-01",
-    "citations": 1389,
+    "fetched": "2027-01-02",
+    "citations": 1391,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -110,7 +110,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:_kc_bZDykSQC",
         "year": 2019,
         "publication": "IEEE International Conference on Image Processing, 2019",
-        "cites": 780
+        "cites": 781
       },
       {
         "title": "CNN detection of GAN-generated face images based on cross-band co-occurrences analysis",
@@ -159,7 +159,7 @@
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:M05iB0D1s5AC",
         "year": 2016,
         "publication": "Springer International Publishing, 2016",
-        "cites": 25
+        "cites": 26
       },
       {
         "title": "Luminance-based video backdoor attack against anti-spoofing rebroadcast detection",
@@ -389,7 +389,7 @@
         "title": "Experimental Demonstration and Linewidth Analysis of Dual-Cascaded All-Optical and Electro-Optical SOA-MZI Mixers for Concurrent Up and Down Frequency Mixing",
         "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Bf9vAicAAAAJ&pagesize=100&citation_for_view=Bf9vAicAAAAJ:cFHS6HbyZ2cC",
         "year": 2026,
-        "publication": "Insights of Electrical Engineering and Technology, 001-001, 2026",
+        "publication": "Insights of Electrical Engineering and Technology 2 (1), 001, 2026",
         "cites": 0
       },
       {
@@ -576,7 +576,11 @@
       },
       {
         "year": 2026,
-        "cites": 336
+        "cites": 338
+      },
+      {
+        "year": 2027,
+        "cites": 6
       }
     ]
   },
@@ -584,7 +588,7 @@
     {
       "t": "A New Backdoor Attack in CNNS by Training Set Corruption Without Label Poisoning",
       "y": 2019,
-      "c": 667,
+      "c": 665,
       "type": "conference-paper",
       "doi": "https://doi.org/10.1109/icip.2019.8802997",
       "venue": "Proceedings - International Conference on Image Processing",
@@ -1949,7 +1953,7 @@
   ],
   "summary": {
     "source": "Google Scholar",
-    "citations": 1389,
+    "citations": 1391,
     "h": 14,
     "i10": 18,
     "papers": 61,
@@ -1997,7 +2001,11 @@
       },
       {
         "year": 2026,
-        "cites": 336
+        "cites": 338
+      },
+      {
+        "year": 2027,
+        "cites": 6
       }
     ],
     "by_year_source": "Google Scholar"
